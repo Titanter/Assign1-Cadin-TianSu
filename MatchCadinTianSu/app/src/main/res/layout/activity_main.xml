@@ -4,49 +4,121 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:weightSum="2"
     android:orientation="vertical"
     tools:context=".MainActivity">
 
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_weight="1">
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:weightSum="3"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id ="@+id/image1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="bottom"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/apple" />
 
-        <ImageButton
-            android:id ="@+id/image1"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
-        <ImageButton
-            android:id ="@+id/image2"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id ="@+id/image2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="bottom"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/orange" />
+        </LinearLayout>
 
-        <ImageButton
-            android:id = "@+id/image3"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id = "@+id/image3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="bottom"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/banana" />
+        </LinearLayout>
 
     </LinearLayout>
 
     <LinearLayout
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_weight="1">
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:weightSum="3">
 
-        <ImageButton
-            android:id ="@+id/image4"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
-        <ImageButton
-            android:id ="@+id/image5"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id = "@+id/image4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="top"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/pear" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id = "@+id/image5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="top"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/pineapple" />
+        </LinearLayout>
 
-        <ImageButton
-            android:id ="@+id/image6"
-            android:layout_width="100dp"
-            android:layout_height="100dp" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="fill_parent"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1">
+            <ImageButton
+                android:id = "@+id/image6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_gravity="top"
+                android:scaleType="centerInside"
+                android:adjustViewBounds="true"
+                android:src = "@drawable/carrot" />
+        </LinearLayout>
 
     </LinearLayout>
 </LinearLayout>
