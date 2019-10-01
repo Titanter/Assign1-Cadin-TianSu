@@ -1,7 +1,9 @@
 package com.example.matchcadintiansu
 
+import android.content.res.Configuration
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import android.widget.LinearLayout
 import kotlin.random.*
 
 class MainActivity : AppCompatActivity() {
@@ -46,6 +48,26 @@ class MainActivity : AppCompatActivity() {
     }
 
     fun launchScores(){
+
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        val parentLayout = findViewById<LinearLayout>(R.id.parentLayout)
+        val column_row1 = findViewById<LinearLayout>(R.id.column_row1)
+        val column_row2 = findViewById<LinearLayout>(R.id.column_row2)
+
+        if(newConfig.orientation === Configuration.ORIENTATION_LANDSCAPE)
+        {
+
+        }
+    }
+
+    private fun flipBoardLandscape(){
+
+    }
+
+    private fun flipBoardPortrati(){
 
     }
 
