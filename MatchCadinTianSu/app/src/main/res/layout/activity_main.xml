@@ -33,6 +33,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/apple" />
 
         </LinearLayout>
@@ -48,6 +49,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/orange" />
         </LinearLayout>
 
@@ -63,6 +65,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/banana" />
         </LinearLayout>
 
@@ -89,6 +92,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/pear" />
         </LinearLayout>
         <LinearLayout
@@ -103,6 +107,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/pineapple" />
         </LinearLayout>
 
@@ -118,6 +123,7 @@
                 android:layout_marginLeft="16dp"
                 android:scaleType="centerInside"
                 android:adjustViewBounds="true"
+                android:onClick="imageClicked"
                 android:src = "@drawable/carrot" />
         </LinearLayout>
 
