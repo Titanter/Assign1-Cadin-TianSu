@@ -1,10 +1,13 @@
 package com.example.matchcadintiansu
 
+import android.app.ActionBar
 import android.content.res.Configuration
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.LinearLayout
+import androidx.core.view.children
 import kotlin.random.*
+import android.widget.Toast
 
 class MainActivity : AppCompatActivity() {
 
@@ -14,6 +17,8 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
         boardArray.shuffle()
+
+        checkScreenRotation(resources.configuration)
 
     }
 
@@ -50,16 +55,59 @@ class MainActivity : AppCompatActivity() {
     fun launchScores(){
 
     }
+    private fun checkScreenRotation(newConfig: Configuration) {
 
-    override fun onConfigurationChanged(newConfig: Configuration) {
-        super.onConfigurationChanged(newConfig)
         val parentLayout = findViewById<LinearLayout>(R.id.parentLayout)
-        val column_row1 = findViewById<LinearLayout>(R.id.column_row1)
-        val column_row2 = findViewById<LinearLayout>(R.id.column_row2)
 
         if(newConfig.orientation === Configuration.ORIENTATION_LANDSCAPE)
         {
+            rotateLandscape(parentLayout)
+        }
+        else if(newConfig.orientation === Configuration.ORIENTATION_PORTRAIT)
+        {
+            rotatePortrait(parentLayout)
+        }
+    }
 
+    private fun rotateLandscape(parentLayout: LinearLayout){
+        parentLayout.orientation = LinearLayout.VERTICAL
+        //rotating the two main horizontal linear layouts
+        for(subParentLayout in parentLayout.children)
+        {
+            when(subParentLayout){
+                is LinearLayout ->{
+                    subParentLayout.orientation = LinearLayout.HORIZONTAL
+                    subParentLayout.layoutParams.width= LinearLayout.LayoutParams.MATCH_PARENT
+                    subParentLayout.layoutParams.height = 0
+                    //setting up the width and height so it doesn't disappear because of weights
+                    for(childLayout in subParentLayout.children)
+                    {
+                        childLayout.layoutParams.height = LinearLayout.LayoutParams.MATCH_PARENT
+                        childLayout.layoutParams.width = 0
+                    }
+                }
+            }
+        }
+    }
+
+    private fun rotatePortrait(parentLayout: LinearLayout){
+        parentLayout.orientation = LinearLayout.HORIZONTAL
+        //rotating the two main horizontal linear layouts
+        for(subParentLayout in parentLayout.children)
+        {
+            when(subParentLayout){
+                is LinearLayout ->{
+                    subParentLayout.orientation = LinearLayout.VERTICAL
+                    subParentLayout.layoutParams.height = LinearLayout.LayoutParams.MATCH_PARENT
+                    subParentLayout.layoutParams.width= 0
+                    //setting up the width and height so it doesn't disappear because of weights
+                    for(childLayout in subParentLayout.children)
+                    {
+                        childLayout.layoutParams.width = LinearLayout.LayoutParams.MATCH_PARENT
+                        childLayout.layoutParams.height = 0
+                    }
+                }
+            }
         }
     }
 
