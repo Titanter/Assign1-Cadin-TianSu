@@ -2,76 +2,37 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:layout_gravity="fill_vertical"
-    android:weightSum="6"
-    android:orientation="vertical"
+    style ="@style/mainContainer"
     tools:context=".MainActivity">
 
 <LinearLayout
     android:id="@+id/parentLayout"
-    android:layout_width="match_parent"
-    android:layout_height="0dp"
-    android:layout_gravity="fill_vertical"
-    android:layout_weight="5"
-    android:weightSum="2"
-    android:orientation="vertical">
+    style="@style/parentContainer">
     <LinearLayout
         android:id="@+id/column_row1"
-        android:layout_height="0dp"
-        android:layout_width="match_parent"
-        android:layout_weight="1"
-        android:layout_gravity="fill_vertical"
-        android:padding="16dp"
-        android:weightSum="3"
-        android:orientation="horizontal">
+        style="@style/columnRowContainer">
 
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id ="@+id/image1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/apple" />
 
         </LinearLayout>
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id ="@+id/image2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/orange" />
         </LinearLayout>
 
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id = "@+id/image3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/banana" />
         </LinearLayout>
 
@@ -79,57 +40,28 @@
 
     <LinearLayout
         android:id="@+id/column_row2"
-        android:layout_height="0dp"
-        android:layout_width="match_parent"
-        android:layout_weight="1"
-        android:padding="16dp"
-        android:weightSum="3"
-        android:orientation="horizontal">
+        style="@style/columnRowContainer">
 
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id = "@+id/image4"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/pear" />
         </LinearLayout>
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id = "@+id/image5"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/pineapple" />
         </LinearLayout>
 
         <LinearLayout
-            android:layout_height="match_parent"
-            android:layout_width="0dp"
-            android:layout_marginLeft="16dp"
-            android:layout_weight="1">
+            style="@style/imageContainer">
             <ImageButton
                 android:id = "@+id/image6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="16dp"
-                android:scaleType="centerInside"
-                android:adjustViewBounds="true"
-                android:onClick="imageClicked"
+                style="@style/imageStyle"
                 android:src = "@drawable/carrot" />
         </LinearLayout>
 
@@ -139,15 +71,29 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_gravity="fill_vertical"
+        android:layout_gravity="bottom"
         android:layout_weight="1">
 
         <Button
-            android:id="@+id/scrambleButton"
+            android:id="@+id/resetButton"
             android:layout_height="wrap_content"
             android:layout_width="wrap_content"
-            android:text="@string/scramble"
-            android:onClick="scrambleButtonHandler"/>
+            android:text="@string/reset_board_button"
+            android:onClick="resetButtonHandler"/>
+        <Button
+            android:id="@+id/zeroButton"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/reset_counters_button"
+            android:onClick="resetCountersHandler"/>
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/scores_button" />
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/about_button" />
 
     </LinearLayout>
 </LinearLayout>
