@@ -8,7 +8,9 @@
     <string name="games_played">Games Played:</string>
     <string name="win_choice">You win! Click on Scramble to play again.</string>
     <string name="lose_choice">Wrong choice.</string>
+    <string name ="lose_title">You have lost</string>
     <string name="lose_game">Game ended, click on Scramble to play again.</string>
+    <string name="scramble">Scramble</string>
     <string name="credits">Made by Cadin and Tian-Su</string>
 
 </resources>
