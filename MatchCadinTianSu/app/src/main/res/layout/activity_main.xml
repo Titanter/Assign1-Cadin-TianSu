@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style ="@style/mainContainer"
+    tools:context=".MainActivity">
+
+<LinearLayout
+    android:id="@+id/parentLayout"
+    style="@style/parentContainer">
+    <LinearLayout
+        android:id="@+id/column_row1"
+        style="@style/columnRowContainer">
+
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id ="@+id/image1"
+                style="@style/imageStyle"
+                android:src = "@drawable/apple" />
+
+        </LinearLayout>
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id ="@+id/image2"
+                style="@style/imageStyle"
+                android:src = "@drawable/orange" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id = "@+id/image3"
+                style="@style/imageStyle"
+                android:src = "@drawable/banana" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/column_row2"
+        style="@style/columnRowContainer">
+
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id = "@+id/image4"
+                style="@style/imageStyle"
+                android:src = "@drawable/pear" />
+        </LinearLayout>
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id = "@+id/image5"
+                style="@style/imageStyle"
+                android:src = "@drawable/pineapple" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/imageContainer">
+            <ImageButton
+                android:id = "@+id/image6"
+                style="@style/imageStyle"
+                android:src = "@drawable/carrot" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="bottom"
+        android:layout_weight="1">
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/reset_board_button"
+            android:onClick="resetButtonHandler"/>
+        <Button
+            android:id="@+id/zeroButton"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/reset_counters_button"
+            android:onClick="resetCountersHandler"/>
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/scores_button" />
+        <Button
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/about_button" />
+
+    </LinearLayout>
+</LinearLayout>

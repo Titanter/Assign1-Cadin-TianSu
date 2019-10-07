@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MatchCadinTianSu</string>
+    <string name="instructions">Find the outlier! (add stuff to this)</string>
+    <string name="reset_board_button">Reset</string>
+    <string name="reset_counters_button">Reset the counters</string>
+    <string name="about_button">About</string>
+    <string name="scores_button">Scores</string>
+    <string name="games_played">Games Played:</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="win_choice">You win! Click on Scramble to play again.</string>
+    <string name="lose_choice">Wrong choice.</string>
+    <string name ="lose_title">You have lost</string>
+    <string name="lose_game">Game ended, click on Scramble to play again.</string>
+    <string name="scramble">Scramble</string>
+    <string name="credits">Made by Cadin and Tian-Su</string>
+    <string name="matchCount">matchCount</string>
+    <string name="gamesPlayed">gamesPlayed</string>
+    <string name="gameErrorCount">gameErrorCount</string>
+    <string name="errorCount">errorCount</string>
+    <string name="badImageIndex">badImageIndex</string>
+    <string name="selectedBadImage">selectedBadImage</string>
+    <string name= "buttonsImages">buttonsImages</string>
+
+</resources>
